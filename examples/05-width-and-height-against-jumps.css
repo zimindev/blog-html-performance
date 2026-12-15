@@ -1,0 +1,12 @@
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.compare img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #21262d;
+}
